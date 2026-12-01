@@ -25,5 +25,19 @@
       "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "shortcuts": [
+    {
+      "name": "Ressources",
+      "url": "ressources.html"
+    },
+    {
+      "name": "Juridique",
+      "url": "juridique.html"
+    },
+    {
+      "name": "Logos",
+      "url": "logos.html"
+    }
   ]
 }
