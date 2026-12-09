@@ -1,6 +1,6 @@
 /* MonTirSportif – site Club : fonctionnement hors connexion (application installable).
    À chaque modification importante du site, augmenter VERSION pour que les téléphones récupèrent la nouvelle version. */
-var VERSION = 'mts-club-2026-12-09-pages-courtes3';
+var VERSION = 'mts-club-2026-12-09-accessibilite';
 var PRECACHE = [
   "./",
   "a-propos.html",
@@ -21,7 +21,7 @@ var PRECACHE = [
   "plan-du-site.html",
   "ressources.html",
   "offline.html",
-  "css/site.css?v=20261124s",
+  "css/site.css?v=20261209a",
   "fonts/barlow-condensed-latin-600-normal.woff2",
   "fonts/barlow-condensed-latin-700-normal.woff2",
   "fonts/inter-latin-400-normal.woff2",
