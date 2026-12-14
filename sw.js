@@ -34,7 +34,7 @@ var PRECACHE = [
   "img/logo.webp",
   "img/picto-club.webp",
   "js/listen.js",
-  "js/nav.js?v=20261213stabq14",
+  "js/nav.js?v=20261214secu",
   "img/icones.svg",
   "js/search.js?v=20261212arbq14",
   "js/share.js?v=20261201bq14",
