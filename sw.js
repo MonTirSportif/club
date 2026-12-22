@@ -1,6 +1,6 @@
 /* MonTirSportif – site Club : fonctionnement hors connexion (application installable).
    À chaque modification importante du site, augmenter VERSION pour que les téléphones récupèrent la nouvelle version. */
-var VERSION = 'mts-club-2026-12-15-secu-favoris';
+var VERSION = 'mts-club-2026-12-22-noms-timers';
 var PRECACHE = [
   "./",
   "a-propos.html",
