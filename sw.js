@@ -1,6 +1,6 @@
 /* MonTirSportif – site Club : fonctionnement hors connexion (application installable).
    À chaque modification importante du site, augmenter VERSION pour que les téléphones récupèrent la nouvelle version. */
-var VERSION = 'mts-club-2026-12-22-noms-timers';
+var VERSION = 'mts-club-2026-12-24-mlaic';
 var PRECACHE = [
   "./",
   "a-propos.html",
@@ -34,7 +34,7 @@ var PRECACHE = [
   "img/logo.webp",
   "img/picto-club.webp",
   "js/listen.js",
-  "js/nav.js?v=20261214secu",
+  "js/nav.js?v=20261224mlaic",
   "img/icones.svg",
   "js/search.js?v=20261212arbq14",
   "js/share.js?v=20261201bq14",
