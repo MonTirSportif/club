@@ -31,6 +31,7 @@
     'autres-sites.html': ['Le club sur les autres sites', 'index.html'],
     'questions-frequentes.html': ['Questions fréquentes', 'index.html'],
     'installations.html': ['Les installations', 'index.html'],
+    'bruit.html': ['Le bruit du stand', 'installations.html'],
     'armes.html': ['La législation sur les armes', 'index.html'],
     'logos.html': ['Logos et pictogrammes', 'index.html'],
     'c-est-nouveau.html': ["C'est nouveau", 'index.html'],

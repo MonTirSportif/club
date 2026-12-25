@@ -1,6 +1,6 @@
 /* MonTirSportif – site Club : fonctionnement hors connexion (application installable).
    À chaque modification importante du site, augmenter VERSION pour que les téléphones récupèrent la nouvelle version. */
-var VERSION = 'mts-club-2026-12-25-pepsup2-sans-activite';
+var VERSION = 'mts-club-2026-12-25-bruit';
 var PRECACHE = [
   "./",
   "a-propos.html",
@@ -15,6 +15,7 @@ var PRECACHE = [
   "questions-frequentes.html",
   "index.html",
   "installations.html",
+  "bruit.html",
   "juridique.html",
   "licencies.html",
   "logos.html",
@@ -34,9 +35,9 @@ var PRECACHE = [
   "img/logo.webp",
   "img/picto-club.webp",
   "js/listen.js",
-  "js/nav.js?v=20261224mlaic",
+  "js/nav.js?v=20261225bruit",
   "img/icones.svg",
-  "js/search.js?v=20261212arbq14",
+  "js/search.js?v=20261225bruit",
   "js/share.js?v=20261201bq14",
   "manifest.webmanifest"
 ];
