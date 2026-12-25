@@ -30,6 +30,7 @@
     'financer-et-accueillir.html': ['Financer et ouvrir le club', 'index.html'],
     'autres-sites.html': ['Le club sur les autres sites', 'index.html'],
     'questions-frequentes.html': ['Questions fréquentes', 'index.html'],
+    'eden.html': ['EDEN, l’espace du licencié', 'ressources.html'],
     'installations.html': ['Les installations', 'index.html'],
     'bruit.html': ['Le bruit du stand', 'installations.html'],
     'armes.html': ['La législation sur les armes', 'index.html'],
