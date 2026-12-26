@@ -26,6 +26,8 @@
     'dirigeants.html': ['Les instances dirigeantes', 'index.html'],
     'licencies.html': ['Le club et ses licenciés', 'index.html'],
     'gestion.html': ['La gestion du club', 'index.html'],
+    'logiciels-du-club.html': ["Les logiciels du club", 'gestion.html'],
+    'projet-associatif.html': ["Le projet associatif du club", 'gestion.html'],
     'creer-et-gerer.html': ['Créer et gérer le club', 'index.html'],
     'stand-et-encadrement.html': ['Le stand et l’encadrement', 'index.html'],
     'financer-et-accueillir.html': ['Financer et ouvrir le club', 'index.html'],
