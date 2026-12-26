@@ -20,6 +20,7 @@
 
   var T = {
     'index.html': ['Accueil', null],
+    'clubs.html': ['Annuaire des clubs', 'index.html'],
     'ressources.html': ['Les ressources du dirigeant', 'index.html'],
     'juridique.html': ['Juridique', 'index.html'],
     'dirigeants.html': ['Les instances dirigeantes', 'index.html'],
